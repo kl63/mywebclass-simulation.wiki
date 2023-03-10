@@ -45,10 +45,10 @@ Welcome to the mywebclass-simulation wiki! Here is all our documentation for thi
   - "As a product owner, I want to work closely with the development team to ensure that user stories are clear and well-defined, so that we can avoid misunderstandings and delays during the deployment process." 
 ### Acceptance Criteria:
  - **1e.a) Story 1:** __Assigned to:_ Lucicto D. _Deadline:_ 3/23/23
-   - The automated testing tool should be selected and integrated into the development workflow within two weeks of starting the project. __Assigned to:_ Lucicto D. _Deadline:_ 3/23/23
+   - The automated testing tool should be selected and integrated into the development workflow within two weeks of starting the project. 
    - The tool should be able to run automated tests quickly and efficiently, with a goal of reducing overall test time by at least 50% compared to manual testing. The tool should be able to detect errors early on in the development process, with a goal of catching at least 80% of errors before they are deployed to production.
    - The automated testing process should be regularly reviewed and optimized to ensure that it remains efficient and effective. 
-- **1e.b) Story 2:** 
+- **1e.b) Story 2:** __Assigned to:_ Kevin L. _Deadline:_ 3/14/23
   - All user stories should be written in clear, concise language that can be easily understood by both the product owner and the development team. 
   - User stories should be accompanied by acceptance criteria that clearly define what needs to be delivered and how it will be measured.
   - The development team should have the opportunity to ask questions and clarify requirements before beginning work on a user story. 
