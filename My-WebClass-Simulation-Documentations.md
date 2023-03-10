@@ -39,16 +39,16 @@ Welcome to the mywebclass-simulation wiki! Here is all our documentation for thi
 - **1c) Develop automated test scripts for all critical functionality:**
   - This epic involves creating automated test scripts for all the critical functionality in the application, including integration, functional, and performance testing. The goal is to ensure that all critical functionality is thoroughly tested in a quick and efficient manner.
 ### User Stories:
-- **1d.a) Story 1:** 
-  - "As a developer, I want to have access to an automated testing tool that can run tests quickly and efficiently, so that I can detect errors early on and reduce deployment times." _Story Points: 3_
-- **1d.b) Story 2:**
-  - "As a product owner, I want to work closely with the development team to ensure that user stories are clear and well-defined, so that we can avoid misunderstandings and delays during the deployment process." _Story Points: 2_
+- **1d.a) Story 1:** _Story Points: 3_
+  - "As a developer, I want to have access to an automated testing tool that can run tests quickly and efficiently, so that I can detect errors early on and reduce deployment times." 
+- **1d.b) Story 2:** _Story Points: 2_
+  - "As a product owner, I want to work closely with the development team to ensure that user stories are clear and well-defined, so that we can avoid misunderstandings and delays during the deployment process." 
 ### Acceptance Criteria:
- - **1e.a) Story 1:**
-   - The automated testing tool should be selected and integrated into the development workflow within two weeks of starting the project.
+ - **1e.a) Story 1:** __Assigned to:_ Lucicto D. _Deadline:_ 3/23/23
+   - The automated testing tool should be selected and integrated into the development workflow within two weeks of starting the project. __Assigned to:_ Lucicto D. _Deadline:_ 3/23/23
    - The tool should be able to run automated tests quickly and efficiently, with a goal of reducing overall test time by at least 50% compared to manual testing. The tool should be able to detect errors early on in the development process, with a goal of catching at least 80% of errors before they are deployed to production.
-   - The automated testing process should be regularly reviewed and optimized to ensure that it remains efficient and effective.
-- **1e.b) Story 2:**
-  - All user stories should be written in clear, concise language that can be easily understood by both the product owner and the development team.
+   - The automated testing process should be regularly reviewed and optimized to ensure that it remains efficient and effective. 
+- **1e.b) Story 2:** 
+  - All user stories should be written in clear, concise language that can be easily understood by both the product owner and the development team. 
   - User stories should be accompanied by acceptance criteria that clearly define what needs to be delivered and how it will be measured.
-  - The development team should have the opportunity to ask questions and clarify requirements before beginning work on a user story.
+  - The development team should have the opportunity to ask questions and clarify requirements before beginning work on a user story. 
