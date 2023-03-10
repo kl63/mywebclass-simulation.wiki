@@ -32,9 +32,12 @@ Welcome to the mywebclass-simulation wiki! Here is all our documentation for thi
 ### Themes:
 - **1a) Continuous delivery:**
   - This theme focuses on optimizing the software delivery process by increasing the speed and frequency of deployments while maintaining high-quality standards.
+- **2a) Increase organic traffic to the website:**
+  - Increasing organic traffic to a website is one of the primary goals of SEO. Organic traffic refers to the traffic that comes to a website through search engine results pages (SERPs) without paying for ads.
 ### Initiatives:
 - **1b) Automated testing:**
   - This initiative involves implementing automated testing tools and processes to ensure that code is tested thoroughly and quickly.
+- 
 ### Epics:
 - **1c) Develop automated test scripts for all critical functionality:**
   - This epic involves creating automated test scripts for all the critical functionality in the application, including integration, functional, and performance testing. The goal is to ensure that all critical functionality is thoroughly tested in a quick and efficient manner.
