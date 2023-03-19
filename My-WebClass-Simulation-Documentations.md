@@ -49,7 +49,7 @@ Welcome to the mywebclass-simulation wiki! Here is all our documentation for thi
 - **2b) On-page optimization of website content and metadata:**
   - It involves optimizing the content and metadata of each page on a website to make it more visible and relevant to search engines and users.
 
-- ** 3b) Privacy-by-design and privacy-by-default**
+- **3b) Privacy-by-design and privacy-by-default**
   - Privacy-by-design refers to the concept of building privacy into the design of products and services from the outset. It involves embedding privacy considerations into the design and development process of new products, services, and systems. 
 
 
