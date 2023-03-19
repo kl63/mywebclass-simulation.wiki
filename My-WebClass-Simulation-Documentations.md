@@ -61,7 +61,7 @@ Welcome to the mywebclass-simulation wiki! Here is all our documentation for thi
 - **2c) Implement responsiveness:**
   - Technical SEO improvements such as site speed, mobile responsiveness, and crawlability
 
--**3c) Ensuring compliance with the GDPR requires a comprehensive approach**
+- **3c) Ensuring compliance with the GDPR requires a comprehensive approach**
   - Conducting a thorough analysis of the organization's data processing activities.Identifying and documenting the legal basis for each data processing activity. Developing and implementing appropriate technical and organizational measures to protect personal data
 
 
