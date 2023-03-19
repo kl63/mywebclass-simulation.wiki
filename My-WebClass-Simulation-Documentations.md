@@ -81,7 +81,7 @@ Welcome to the mywebclass-simulation wiki! Here is all our documentation for thi
 - **2d.b) Story 2:** _Story Points: 3_
   - "As an analyst, I want to measure website traffic and user behavior using Google Analytics, so that I can track the effectiveness of our SEO efforts."
 
--**3c.a) Story 1:** _Story Points: 3_
+- **3c.a) Story 1:** _Story Points: 3_
   - As a data subject, I want to be able to exercise my right to access my personal data.
 
 
